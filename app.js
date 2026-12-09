@@ -52,7 +52,7 @@ const productos = [
     nombre: "Rasasi Hawas Fire",
     marca: "Rasasi",
     imagen: "img/hawas-fire.avif",
-    estado: "disponible",
+    estado: "agotado",
     opciones: [
       { tamano: "3 ml", precio: 55 },
       { tamano: "5 ml", precio: 80 },
