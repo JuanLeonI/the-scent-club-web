@@ -1,28 +1,8 @@
 // Número de teléfono de tu negocio (formato internacional sin signos ni espacios)
-const TELEFONO_WHATSAPP = "526624452009";
+const TELEFONO_WHATSAPP = "526624203689";
 
 // 1. Catálogo de perfumes
 const productos = [
-  {
-    id: 1,
-    nombre: "Rasasi Hawas Ice",
-    marca: "Rasasi",
-    imagen: "img/hawas-ice.avif",
-    estado: "agotado",
-    opciones: [
-      { tamano: "3 ml", precio: 50 },
-      { tamano: "5 ml", precio: 75 },
-      { tamano: "10 ml", precio: 135 }
-    ]
-  },
-  {
-    id: 2,
-    nombre: "Rasasi Hawas For Him",
-    marca: "Rasasi",
-    imagen: "img/hawas-for-him.avif",
-    estado: "agotado",
-    opciones: []
-  },
   {
     id: 3,
     nombre: "Rasasi Hawas Tropical",
@@ -35,30 +15,7 @@ const productos = [
       { tamano: "10 ml", precio: 140 }
     ]
   },
-  {
-    id: 4,
-    nombre: "Rasasi Hawas Malibu",
-    marca: "Rasasi",
-    imagen: "img/hawas-malibu.avif",
-    estado: "disponible",
-    opciones: [
-      { tamano: "3 ml", precio: 55 },
-      { tamano: "5 ml", precio: 80 },
-      { tamano: "10 ml", precio: 145 }
-    ]
-  },
-  {
-    id: 5,
-    nombre: "Rasasi Hawas Fire",
-    marca: "Rasasi",
-    imagen: "img/hawas-fire.avif",
-    estado: "agotado",
-    opciones: [
-      { tamano: "3 ml", precio: 55 },
-      { tamano: "5 ml", precio: 80 },
-      { tamano: "10 ml", precio: 140 }
-    ]
-  },
+
   {
     id: 6,
     nombre: "Armaf Club De Nuit Blue Iconic",
@@ -168,26 +125,6 @@ const productos = [
     ]
   },
   {
-    id: 15,
-    nombre: "Bharara King",
-    marca: "Bharara",
-    imagen: "img/bharara-king.avif",
-    estado: "disponible",
-    opciones: [
-      { tamano: "3 ml", precio: 65 },
-      { tamano: "5 ml", precio: 95 },
-      { tamano: "10 ml", precio: 175 }
-    ]
-  },
-  {
-    id: 16,
-    nombre: "Lattafa Yara Rosa",
-    marca: "Lattafa",
-    imagen: "img/yara-rosa.avif",
-    estado: "agotado",
-    opciones: []
-  },
-  {
     id: 17,
     nombre: "Lattafa Pride Art Of Universe",
     marca: "Lattafa",
@@ -209,46 +146,6 @@ const productos = [
       { tamano: "3 ml", precio: 45 },
       { tamano: "5 ml", precio: 65 },
       { tamano: "10 ml", precio: 110 }
-    ]
-  },
-  {
-    id: 19,
-    nombre: "Tag Him Uomo Rosso",
-    marca: "Armaf",
-    imagen: "img/tag-him-uomo-rosso.avif",
-    estado: "agotado",
-    opciones: []
-  },
-  {
-    id: 20,
-    nombre: "B.A.D. Femme",
-    marca: "Maison Alhambra",
-    imagen: "img/bad-femme.avif",
-    estado: "agotado",
-    opciones: []
-  },
-  {
-    id: 21,
-    nombre: "Armaf Club De Nuit Woman",
-    marca: "Armaf",
-    imagen: "img/cdn-woman.avif",
-    estado: "disponible",
-    opciones: [
-      { tamano: "3 ml", precio: 45 },
-      { tamano: "5 ml", precio: 65 },
-      { tamano: "10 ml", precio: 110 }
-    ]
-  },
-  {
-    id: 22,
-    nombre: "Hawas Private Luceo",
-    marca: "Rasasi",
-    imagen: "img/hawas-luceo.avif", 
-    estado: "nuevo",
-    opciones: [
-      { tamano: "3 ml", precio: 65 },
-      { tamano: "5 ml", precio: 95 },
-      { tamano: "10 ml", precio: 175 }
     ]
   },
   {
