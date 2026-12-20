@@ -4,19 +4,6 @@ const TELEFONO_WHATSAPP = "526624203689";
 // 1. Catálogo de perfumes
 const productos = [
   {
-    id: 3,
-    nombre: "Rasasi Hawas Tropical",
-    marca: "Rasasi",
-    imagen: "img/hawas-tropical.avif",
-    estado: "disponible",
-    opciones: [
-      { tamano: "3 ml", precio: 55 },
-      { tamano: "5 ml", precio: 80 },
-      { tamano: "10 ml", precio: 140 }
-    ]
-  },
-
-  {
     id: 6,
     nombre: "Armaf Club De Nuit Blue Iconic",
     marca: "Armaf",
@@ -296,11 +283,6 @@ function enviarPedidoWhatsApp() {
   mensaje += `\n*Total a pagar:* $${total} MXN\n\n`;
   mensaje += "¿Tienen disponibilidad para entrega?\n\n";
   
-  // Invitación al Canal de WhatsApp agregada al final
-  mensaje += " *¡Únete a nuestro Canal exclusivo!*\n";
-  mensaje += "Entérate antes que nadie de promociones, nuevos lanzamientos y días de ruleta de descuentos:\n";
-  mensaje += "https://whatsapp.com/channel/0029Vb95qGN1NCrL6kdtGO07";
-
   const mensajeEncoded = encodeURIComponent(mensaje);
   const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${mensajeEncoded}`;
 
