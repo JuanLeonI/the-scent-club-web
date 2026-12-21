@@ -16,18 +16,6 @@ const productos = [
     ]
   },
   {
-    id: 7,
-    nombre: "Armaf Club De Nuit Urban Man Elixir",
-    marca: "Armaf",
-    imagen: "img/cdn-urban.avif",
-    estado: "disponible",
-    opciones: [
-      { tamano: "3 ml", precio: 50 },
-      { tamano: "5 ml", precio: 70 },
-      { tamano: "10 ml", precio: 130 }
-    ]
-  },
-  {
     id: 8,
     nombre: "Armaf Odyssey Nexus",
     marca: "Armaf",
@@ -140,7 +128,7 @@ const productos = [
     nombre: "Club de Nuit Untold",
     marca: "Armaf",
     imagen: "img/cdn-untold.avif",
-    estado: "nuevo",
+    estado: "disponible",
     opciones: [
       { tamano: "3 ml", precio: 55 },
       { tamano: "5 ml", precio: 80 },
